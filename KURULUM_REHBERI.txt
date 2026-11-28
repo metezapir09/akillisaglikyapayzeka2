@@ -1,0 +1,23 @@
+AKILLI SAĞLIK ASİSTANI - EN RAHAT & HATASIZ APK DERLEME REHBERİ
+==============================================================
+
+Bu paketin içinde 3 hazır dosya bulunur:
+1. main.py          -> Orijinal uygulamanızın tüm özelliklerini koruyan mobil sürüm
+2. buildozer.spec   -> Android izinleri ve kütüphaneleri eksiksiz ayarlanmış yapılandırma
+3. .github/workflows/build_apk.yml -> Bilgisayarınıza hiçbir şey kurmadan bulutta APK üreten otomasyon
+
+YÖNTEM 1: EN RAHAT YOL (GITHUB ACTIONS İLE TEK TIKLA BULUTTA APK ÜRETME)
+----------------------------------------------------------------------
+Bilgisayarınıza Linux, SDK, NDK veya Buildozer kurmanıza gerek kalmadan ücretsiz APK üretir:
+1. GitHub'da yeni ve boş bir depo (Repository) oluşturun.
+2. Bu ZIP içindeki tüm dosyaları (klasör yapısını bozmadan: main.py, buildozer.spec ve .github/workflows/build_apk.yml) deponuza yükleyin.
+3. GitHub deponuzun üst menüsünden "Actions" sekmesine tıklayın.
+4. Sol taraftan "Android APK Derle" iş akışını seçip "Run workflow" butonuna basın.
+5. Yaklaşık 12-15 dakika içinde derleme tamamlandığında sayfanın en altındaki "Artifacts" kısmından "Akilli-Saglik-Asistani-APK" dosyasını indirip telefonunuza kurabilirsiniz.
+
+YÖNTEM 2: YEREL LINUX / WSL2 (UBUNTU) ÜZERİNDE DERLEME
+------------------------------------------------------
+1. Terminalde proje klasörüne girin.
+2. `pip install buildozer==1.5.0 cython==0.29.36` komutunu çalıştırın.
+3. `buildozer android debug` komutunu çalıştırın.
+4. İşlem bittiğinde `.apk` dosyanız `bin/` klasörü içinde hazır olacaktır.
